@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "js-project-initializer"
+version = "1.0.0"
+description = "A cross-platform GUI tool to scaffold JavaScript projects (Vite, React, Next.js, Vue, Express)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Saksham Tale" }
+]
+
+dependencies = [
+  "PyQt5>=5.15.0"
+]
+
+keywords = [
+  "pyqt5",
+  "desktop-app",
+  "javascript",
+  "project-generator",
+  "vite",
+  "react",
+  "nextjs",
+  "vue",
+  "express"
+]
+
+[project.urls]
+Homepage = "https://github.com/Saksham-cmd-tech/js-project-initializer"
+Repository = "https://github.com/Saksham-cmd-tech/js-project-initializer"
+Issues = "https://github.com/Saksham-cmd-tech/js-project-initializer/issues"
+
+[project.scripts]
+js-project-initializer = "main:main"
